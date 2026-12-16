@@ -1,0 +1,35 @@
+{
+  "id": "com.clodhub.store-update",
+  "name": "Store updates",
+  "kind": "component",
+  "status": "example",
+  "package": "pkg:clod/com.clodhub/store-update",
+  "version": "0.14.0",
+  "ports": [
+    {
+      "id": "updates",
+      "name": "Updates",
+      "direction": "output",
+      "kind": "interface",
+      "type": "com.clodhub/updates",
+      "version": "1.0.0"
+    }
+  ],
+  "settings": [
+    {
+      "id": "enabled",
+      "name": "Enabled",
+      "type": "boolean",
+      "required": false,
+      "secret": false,
+      "default": true
+    },
+    {
+      "id": "inviteAddress",
+      "name": "Inviteaddress",
+      "type": "string",
+      "required": false,
+      "secret": false
+    }
+  ]
+}
